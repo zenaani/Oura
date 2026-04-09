@@ -1,0 +1,128 @@
+{
+  "@@locale": "en",
+  "appName": "Oura",
+
+  "welcome": "Welcome !",
+  "signInSubtitle": "Sign in to continue",
+  "username": "Username",
+  "password": "Password",
+  "forgotPassword": "Forgot Password?",
+  "signIn": "Sign in",
+  "alreadyHaveAccount": "Already have an account? ",
+  "newUser": "New User? ",
+  "register": "Register",
+  "or": "Or",
+  "continueWithGoogle": "Continue with Google",
+  "continueWithApple": "Continue with Apple",
+  "usernameRequired": "Username is required",
+  "passwordRequired": "Password is required",
+
+  "hello": "Hello !",
+  "createAccount": "Create your account",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "email": "Email",
+  "signUp": "Sign Up",
+  "firstNameRequired": "First name is required",
+  "lastNameRequired": "Last name is required",
+  "emailRequired": "Email is required",
+  "login": "Login",
+
+  "homeTitle": "Oura",
+  "ouraStore": "Oura Store",
+  "categories": "Categories",
+  "noProductsFound": "No products found.",
+  "failedToLoadProducts": "Failed to load products",
+  "limitItemsPerPage": "Limit items per page",
+  "nItems": "{count} items",
+  "@nItems": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "myCart": "My Cart",
+  "yourCartIsEmpty": "Your cart is empty",
+  "emptyCartSubtitle": "Looks like you haven't added\nanything yet.",
+  "startShopping": "Start Shopping",
+  "total": "Total:",
+  "checkout": "Checkout ({count} items)",
+  "@checkout": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "retry": "Retry",
+  "failedToLoadCart": "Failed to load cart.",
+  "category": "Category",
+  "addToCart": "Add to Cart",
+  "addedToCart": "{title} added to cart!",
+  "@addedToCart": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "goToCart": "Go to Cart",
+
+  "contactInformation": "Contact Information",
+  "phone": "Phone",
+  "location": "Location",
+  "appSettings": "App Settings",
+  "language": "Language",
+  "selectLanguage": "Select Language",
+  "english": "English",
+  "arabic": "العربية (Arabic)",
+  "darkTheme": "Dark Theme",
+  "lightTheme": "Light Theme",
+  "logOut": "Log out",
+
+  "checkoutTitle": "Checkout",
+  "totalToPay": "Total to Pay: ${total}",
+  "@totalToPay": {
+    "placeholders": {
+      "total": { "type": "String" }
+    }
+  },
+  "securePaymentGateway": "This is a secure, simulated payment gateway.",
+  "confirmAndPayNow": "Confirm & Pay Now",
+  "paymentSuccessful": "Payment Successful!",
+  "redirectingToHome": "Redirecting to home...",
+
+  "noConnection": "No Connection - Viewing Offline Data",
+
+  "onboardingTitle1": "Discover Great Products",
+  "onboardingSubtitle1": "Find everything you need at unbeatable prices securely curated exclusively for you.",
+  "onboardingTitle2": "Fast Delivery Networking",
+  "onboardingSubtitle2": "Lightning speeds organically delivering goods directly onto your doorstep automatically.",
+  "onboardingTitle3": "Secure Payment Pipeline",
+  "onboardingSubtitle3": "Safeguard your entire lifecycle natively preventing malicious hardware exploits globally.",
+  "skip": "Skip",
+  "next": "Next",
+  "getStarted": "Get Started",
+
+  "navHome": "Home",
+  "navSearch": "Search",
+  "navCategory": "Category",
+  "navCart": "Cart",
+  "navSettings": "Settings",
+
+  "failedToLoadProductDetails": "Failed to load product details.",
+  "specifications": "Specifications",
+  "weight": "Weight",
+  "dimensions": "Dimensions",
+  "warranty": "Warranty",
+  "shipping": "Shipping",
+  "returns": "Returns",
+  "viewMore": "View More",
+  "viewLess": "View Less",
+  "ratingAndReviews": "Rating and Reviews",
+  "noReviewsYet": "No reviews yet.",
+  "reviews": "reviews",
+  "nStar": "{count} Star",
+  "@nStar": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "search": "Search"
+}
